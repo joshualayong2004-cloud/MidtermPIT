@@ -1,0 +1,96 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eaeaea;
+}
+
+
+header {
+    background: #2f2f2f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+
+.contact {
+    text-align: center;
+}
+
+
+.about1 {
+    text-align: center;
+}
+
+.about1 img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+
+.educ ul {
+    padding-left: 20px;
+}
+
+
+.Project ul {
+    padding-left: 20px;
+}
+
+
+.messagebx input,
+.messagebx textarea {
+    width: 95%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+.messagebx button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.messagebx button:hover {
+    background: lightblue;
+}
+
+
+h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+#Project {
+    display: flex;        
+    gap: 20px;            
+    list-style: none;     
+    padding: 0;
+}
+
+#Project li {
+    text-align: center;
+}
+
+#Project img {
+    width: 240px;
+    height: auto;
+}

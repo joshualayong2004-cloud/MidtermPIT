@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Resume</title>
+    <link rel="stylesheet" href="Style1.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+ <header>
+    <h1 id="Resume">My Resume</h1>
+
+    <nav>
+         <a href="#Contact">Contact</a> 
+        <a href="#about">About</a>
+        <a href="#education">Education</a>  
+        <a href="#Projects">Project</a>
+        <a href="#Message">Message Me</a> 
+    </nav>
+</header>
+
+<Section id="Contact">
+<div class="contact">
+    <h2>My Contact Information</h2>
+    <ul><h3>Joshua Marc P. Layong</h3></ul>
+<ul>Contact Number: 09978611805</ul>
+<ul>Email: Joshualayong2004@gmail.com</ul>
+</div>
+
+<section id="about">
+    <div class="about1">
+        <img src="profile.jpg" alt="Profile" width="150">
+        <h2>About Me</h2>
+        <p>I am a second-year IT student at the University of Science and Technology of Southern Philippines
+        <br> with a strong focus on building responsive web applications and interactive systems.
+        <br> Gaining experience in HTML, CSS, and UI design principles. An analythical thinker who enjoys
+        <br> tackling complex logic problems.
+        </p>
+
+        <button id="toggleAbout">View More</button>
+
+        <p id="moreAbout" style="display:none;">
+            I motivated IT Sophomore at USTP specializing Web and Game development. I am passionate 
+            <br> about creating intuitive user experience and solving programming challenges.
+            <br> I am also commited to grow as a developer through hands-on practices and collaborative projects
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <div class="educ">
+        <h2>Education</h2>
+        <ul>
+            <li>2024 - Present | University of Science and Technology of Southern Philippines</li>
+             <li>2022 - 2023 | Capitol University</li>
+             <li>2019 - 2020 | Pilgrim Christian College</li>
+            <li>2016 - 2017 | Cagayan de Oro Christian School</li>
+        </ul>
+    </div>
+</section>
+
+<section id="Projects">
+  <div class="Project"> 
+    <h2>My Projects</h2>
+
+    <button id="LoadProjects"> Load My Projects</button>
+    <ul id="Project"></ul>
+  </div>
+</section>
+
+<!-- AI Prompt -->
+<section id="Message">
+    <div class="messagebx">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name"><br>
+            <input type="email" id="email" placeholder="Email"><br>
+            <textarea id="message" placeholder="Message"></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+
+        <p id="formMsg"></p>
+    </div>
+</section>
+
+</Section>
+
+<script src="JS.js"></script>
+</body>
+</html>
