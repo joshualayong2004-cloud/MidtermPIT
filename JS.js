@@ -71,3 +71,14 @@ $(document).ready(function () {
     });
 
 });
+
+ $("#darkModeToggle").on("click", function () {
+        $("body").toggleClass("dark-mode");
+
+        if ($("body").hasClass("dark-mode")) {
+            $(this).text("Light Mode");
+        } else {
+            $(this).text("Dark Mode");
+        }
+    });
+

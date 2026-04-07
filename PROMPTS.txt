@@ -1,0 +1,33 @@
+Entry #1
+Tool Used: ChatGPT
+Prompt (copy-paste exactly):
+ <section id="contact">
+<h2>Contact Me</h2>
+<form id="contactForm">
+<input type="text" id="name" placeholder="Name"><br>
+<input type="email" id="email" placeholder="Email"><br>
+<textarea id="message" placeholder="Message"></textarea><br>
+<button type="submit">Send</button>
+</form>
+<p id="formMsg"></p>
+</section>
+
+AI Output (summary or screenshot reference): 
+
+A message box for name, email, and message or text area
+
+How I used/modified it in my project:
+No Revision
+
+
+Entry #2 (repeat as needed)
+Tool Used: ChatGPT
+Prompt (copy-paste exactly): 
+document.getElementById("toggleAbout").onclick = function () { let more = document.getElementById("moreAbout"); if (more.style.display === "none") { more.style.display = "block"; } else { more.style.display = "none"; } }; document.getElementById("LoadProjects").onclick = function () { let projects = [ "Student Information System", "Simple Calculator App", "Portfolio Website" ]; let list = document.getElementById("Project"); list.innerHTML = ""; // clear first projects.forEach(function (proj) { let li = document.createElement("li"); li.textContent = proj; list.appendChild(li); }); };
+
+AI Output (summary or screenshot reference):
+
+A button wherein if you click it, the projects will appear
+
+How I used/modified it in my project:
+I revised/modified the contents inside the “Load project” inserting pictures and actual samples of the Projects that I’ve made.
